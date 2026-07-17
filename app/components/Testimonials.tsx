@@ -2,29 +2,41 @@
 import { motion } from "framer-motion";
 
 const quotes = [
-  { name: 'Κατερίνα — Noir Coffee', text: 'Η συνεργασία ανέβασε την εικόνα του brand και την πελατεία μας.' },
-  { name: 'Γιώργος — Élan Beauty', text: 'Απίστευτη αύξηση engagement και νέοι πελάτες.' },
+  {
+    name: "Noir Coffee House",
+    role: "Brand identity client",
+    text: "The redesign finally made the site feel premium instead of heavy. It reads faster and converts better.",
+  },
+  {
+    name: "Atelier One",
+    role: "Creative direction client",
+    text: "The new structure gave us the same polished energy as the reference while still feeling like our own brand.",
+  },
 ];
 
-export default function Testimonials(){
+export default function Testimonials() {
   return (
     <section className="section" id="testimonials">
       <div className="section-heading">
-        <h2>Τι λένε οι πελάτες μας</h2>
-        <p>Αληθινές φωνές, πραγματικά αποτελέσματα.</p>
+        <div>
+          <p className="eyebrow">Testimonials</p>
+          <h2>Clients notice when the experience becomes clearer, lighter, and easier to trust.</h2>
+        </div>
+        <p>These layouts are designed to feel premium before a visitor even reads the second paragraph.</p>
       </div>
-      <div style={{display:'grid',gridTemplateColumns:'repeat(2,1fr)',gap:12}}>
-        {quotes.map((q, i) => (
-          <motion.div key={i} className="about-card" whileHover={{ y: -6 }}>
-            <div style={{display:'flex',gap:12,alignItems:'center',marginBottom:8}}>
-              <div style={{width:48,height:48,borderRadius:999,background:'var(--surface-2)'}} />
+
+      <div className="testimonial-grid">
+        {quotes.map((quote, index) => (
+          <motion.article key={quote.name} className="about-card testimonial-card" whileHover={{ y: -6 }}>
+            <div className="testimonial-top">
+              <div className="testimonial-avatar">{index + 1}</div>
               <div>
-                <strong>{q.name}</strong>
-                <div style={{color:'var(--muted)'}}>Client</div>
+                <strong>{quote.name}</strong>
+                <div>{quote.role}</div>
               </div>
             </div>
-            <p style={{margin:0,color:'var(--muted)'}}>{q.text}</p>
-          </motion.div>
+            <p>{quote.text}</p>
+          </motion.article>
         ))}
       </div>
     </section>

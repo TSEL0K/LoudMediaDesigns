@@ -1,13 +1,19 @@
-export default function FinalCTA(){
+export default function FinalCTA() {
   return (
-    <section className="section" id="final-cta">
-      <div className="about-card" style={{display:'flex',alignItems:'center',justifyContent:'space-between',gap:12}}>
+    <section className="section" id="pricing">
+      <div className="about-card final-cta-card">
         <div>
-          <h2 style={{margin:0}}>Έτοιμοι να ανεβάσουμε το brand σας;</h2>
-          <p style={{margin:0,color:'var(--muted)'}}>Μιλήστε με την ομάδα μας για να συζητήσουμε στόχους και επόμενα βήματα.</p>
+          <p className="eyebrow">Next step</p>
+          <h2>Ready to bring this brighter dark direction into your brand?</h2>
+          <p>
+            We can shape the landing page, refine the content flow, and turn the whole experience
+            into a cleaner sales asset.
+          </p>
         </div>
         <div>
-          <a className="button primary" href="#contact">Ζητήστε προσφορά</a>
+          <a className="button primary" href="#contact">
+            Request a quote
+          </a>
         </div>
       </div>
     </section>
