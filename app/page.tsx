@@ -17,7 +17,6 @@ export default function Home() {
       <div className="noise" />
       <div className="container">
         <NavBar />
-
         <Hero />
         <Trust />
         <WhyChoose />
@@ -30,34 +29,41 @@ export default function Home() {
         <section className="section contact-section" id="contact">
           <div className="contact-grid">
             <div className="contact-card">
-              <p className="eyebrow">Επικοινωνήστε</p>
-              <h2>Είστε έτοιμοι να ξεκινήσουμε;</h2>
-              <p>Πείτε μας λίγα λόγια για το έργο και θα σας απαντήσουμε με ένα προσαρμοσμένο σχέδιο δράσης.</p>
+              <p className="eyebrow">Contact us</p>
+              <h2>Ready to build something sharper?</h2>
+              <p>
+                Share a few details about your project and we&apos;ll come back with a focused
+                direction, clear next steps, and a design approach that fits your goals.
+              </p>
               <div className="socials">
-                <a href="Μailto:social@loudmediadesigns.com">social@loudmediadesigns.com</a>
-                <a href="https://www.instagram.com/loudmediadesigns/" target="_blank" rel="noreferrer">Instagram</a>
+                <a href="mailto:social@loudmediadesigns.com">social@loudmediadesigns.com</a>
+                <a href="https://www.instagram.com/loudmediadesigns/" target="_blank" rel="noreferrer">
+                  Instagram
+                </a>
               </div>
             </div>
 
             <div className="form-card">
               <form action="#" method="post">
                 <label>
-                  Όνομα
-                  <input name="name" required placeholder="Το όνομά σας" />
+                  Name
+                  <input name="name" required placeholder="Your name" />
                 </label>
                 <label>
-                  Επιχείρηση
-                  <input name="company" required placeholder="Όνομα επιχείρησης" />
+                  Company
+                  <input name="company" required placeholder="Company name" />
                 </label>
                 <label>
                   Email
                   <input name="email" required type="email" placeholder="you@business.com" />
                 </label>
                 <label>
-                  Μήνυμα
-                  <textarea name="message" required rows={4} placeholder="Πείτε μας για το έργο" />
+                  Project brief
+                  <textarea name="message" required rows={4} placeholder="Tell us what you want to build" />
                 </label>
-                <button className="button primary" type="submit">Αποστολή μηνύματος</button>
+                <button className="button primary" type="submit">
+                  Send message
+                </button>
               </form>
             </div>
           </div>
